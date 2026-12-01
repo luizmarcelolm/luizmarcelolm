@@ -23,6 +23,11 @@ Engenheiro da Computação. Desenvolvo automações e integrações entre sistem
 **[Orçamentos LM](https://github.com/orcamento-saas/orcamento-frontend)**: SaaS para criar, enviar e acompanhar orçamentos, com assinatura digital do cliente, geração de PDF, painel administrativo e planos pagos via Pix e cartão (Asaas).
 `Next.js` `TypeScript` `Tailwind` `Supabase` `Asaas`
 
+## 🚧 Em desenvolvimento
+
+- **[The Barber Hub](https://thebarberhub-kohl.vercel.app/)**: SaaS multi-tenant para barbearias: gestão da loja, equipe, agenda, serviços/produtos, identidade visual e páginas públicas, com isolamento de dados por barbearia e painel da plataforma.
+- **[MyProgress](https://myprogress-eta.vercel.app/)**: app web de treino e dieta, feito para o dia a dia no celular. Cada pessoa tem login e dados próprios; o plano se ajusta pelas medidas da semana (peso, cintura e força).
+
 ## 🌐 Sites para pequenos negócios
 
 - **[Luisa Enfeites](https://luisa-enfeites.vercel.app/)**: loja de velas artesanais
